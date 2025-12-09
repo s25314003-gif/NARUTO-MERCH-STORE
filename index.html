@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto Merch Store - Official Merchandise & Collectibles</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text">NARUTO</span>
+                    <span class="logo-subtext">MERCH STORE</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Welcome Message Container (JavaScript will populate this) -->
+    <div id="welcome-message"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Believe It!</h1>
+                <p class="hero-subtitle">Your Ultimate Destination for Authentic Naruto Merchandise</p>
+                <a href="products.html" class="btn-primary pulse">Shop Now</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE FEATURE: Ninja Quiz -->
+    <section class="ninja-quiz-section">
+        <div class="container">
+            <div class="quiz-box">
+                <div class="quiz-header">
+                    <i class="fas fa-fire fire-icon"></i>
+                    <h2>Discover Your Ninja Identity!</h2>
+                    <i class="fas fa-fire fire-icon"></i>
+                </div>
+                <p class="quiz-description">Answer these questions to find out which Naruto character matches your personality!</p>
+                
+                <div id="quiz-container">
+                    <div class="quiz-question active" data-question="1">
+                        <h3>What's your greatest strength?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-btn" data-answer="naruto">Never giving up</button>
+                            <button class="quiz-btn" data-answer="sasuke">Natural talent</button>
+                            <button class="quiz-btn" data-answer="sakura">Intelligence & precision</button>
+                            <button class="quiz-btn" data-answer="kakashi">Strategic thinking</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="2">
+                        <h3>What's your fighting style?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-btn" data-answer="naruto">Overwhelming power</button>
+                            <button class="quiz-btn" data-answer="sasuke">Speed & precision</button>
+                            <button class="quiz-btn" data-answer="sakura">Medical support</button>
+                            <button class="quiz-btn" data-answer="kakashi">Tactical diversity</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question" data-question="3">
+                        <h3>What motivates you most?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-btn" data-answer="naruto">Protecting friends</button>
+                            <button class="quiz-btn" data-answer="sasuke">Personal power</button>
+                            <button class="quiz-btn" data-answer="sakura">Proving yourself</button>
+                            <button class="quiz-btn" data-answer="kakashi">Honoring the past</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="quiz-result hidden">
+                    <div class="result-card">
+                        <img id="result-image" src="" alt="Character">
+                        <h3 id="result-character"></h3>
+                        <p id="result-description"></p>
+                        <button id="restart-quiz" class="btn-primary">Take Quiz Again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-decoration">⚡</span>
+                Featured Merchandise
+                <span class="title-decoration">⚡</span>
+            </h2>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge">New</div>
+                    <img src="https://sspark.genspark.ai/cfimages?u1=5r8pjWXSG2nonTUBJhhaC%2BBuS2D4Ob%2B%2Fz9lxieA5sKAAigEW%2F2Qe17S59Bk%2Folx2bSYc6xem8VZndfHQufGpK7Ve9w%3D%3D&u2=ruap7oemGoUbvOHR&width=2560" alt="Naruto Action Figure">
+                    <div class="product-info">
+                        <h3>Naruto Uzumaki Figure</h3>
+                        <p class="product-description">Premium collectible figure with authentic details</p>
+                        <div class="product-price">$49.99</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-badge hot">Hot</div>
+                    <img src="https://sspark.genspark.ai/cfimages?u1=r%2FyoaM6OO0kU7dTBylj%2Bhx7WYgtxDatcNExvOWM94omHZkcIIGUqm85eLUYymf6YyY3JCtnxTWIjG30JbKNk&u2=v%2BfuVOTSuU9gmBbr&width=2560" alt="Naruto T-Shirt">
+                    <div class="product-info">
+                        <h3>Ichiraku Ramen T-Shirt</h3>
+                        <p class="product-description">Comfortable cotton tee with iconic design</p>
+                        <div class="product-price">$29.99</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-badge">Limited</div>
+                    <img src="https://sspark.genspark.ai/cfimages?u1=8ruf4qxqqOr%2B39jEgQrHxdfM0cHNpSipuPktbea7Lk5WojMchrNmEQUPR4UzyOnOzZ9VLbT0bq3kifAwiacVgBQEIvq5XTd350o%3D&u2=z4KyVUWmASzXB0fo&width=2560" alt="Naruto Statue">
+                    <div class="product-info">
+                        <h3>Naruto Collectible Statue</h3>
+                        <p class="product-description">Limited edition 15cm statue</p>
+                        <div class="product-price">$79.99</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://sspark.genspark.ai/cfimages?u1=RkGDcMe9M4GegbGcHRIaAgho%2FiGqvq5KkWNENMmsfZUqnJJW6e75EU8o8wyTEdkaLOMe5NTLa%2BzWeIAofChkHH8Niw%3D%3D&u2=HQnph6SELv0beF8M&width=2560" alt="Mini Figures">
+                    <div class="product-info">
+                        <h3>Mini Figure Collection</h3>
+                        <p class="product-description">Set of collectible mini figures</p>
+                        <div class="product-price">$39.99</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="products.html" class="btn-secondary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <h3>Authentic Products</h3>
+                    <p>100% officially licensed merchandise</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast feature-icon"></i>
+                    <h3>Fast Shipping</h3>
+                    <p>Worldwide delivery in 5-7 days</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-undo feature-icon"></i>
+                    <h3>Easy Returns</h3>
+                    <p>30-day money-back guarantee</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Always here to help you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Your trusted source for authentic Naruto merchandise and collectibles.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Galib Bin Alam | ID: 25314003</p>
+                <p>&copy; 2024 Naruto Merch Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
